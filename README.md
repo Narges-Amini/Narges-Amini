@@ -1,5 +1,5 @@
- Hi, I'm Narges!
- ---
+## Hi, I'm Narges!
+ 
 # Junior Web Developer | Cloud & AI Enthusiast
 
 I'm passionate about technology, building digital solutions,
@@ -26,13 +26,6 @@ and Artificial Intelligence.
 
 #  My Projects
 [Explore My Projects](projects/project-links.md)
-
-##  GitHub Contribution
-![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Narges-Amini&theme=github-compact&hide_border=true&area=true)
-
-#  My Journey
-Exploring, learning, and building projects in Web Development,
-Cloud Computing, and Artificial Intelligence.
 
 #  Connect With Me
 - GitHub: https://github.com/Narges-Amini
