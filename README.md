@@ -28,11 +28,7 @@ and Artificial Intelligence.
 [Explore My Projects](projects/project-links.md)
 
 ##  GitHub Contribution
-<div align="center">
-
-
-
-</div>
+![GitHub Contributions](https://ghchart.rshah.org/409ba5/Narges-Amini)
 
 #  My Journey
 Exploring, learning, and building projects in Web Development,
