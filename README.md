@@ -22,7 +22,7 @@ and Artificial Intelligence.
 - Postman
 
 ##  My Portfolio
-[![Portfolio](https://img.shields.io/badge/Visit-My_Portfolio-purple?style=for-the-badge)]([YOUR_LIVE_WEBSITE_URL](https://narges-amini.github.io/My-Tech-Journey/))
+[![Portfolio](https://img.shields.io/badge/Visit-My_Portfolio-purple?style=for-the-badge)](https://narges-amini.github.io/My-Tech-Journey/)
 
 #  My Projects
 [Explore My Projects](projects/project-links.md)
