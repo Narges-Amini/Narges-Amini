@@ -28,7 +28,7 @@ and Artificial Intelligence.
 [Explore My Projects](projects/project-links.md)
 
 ##  GitHub Contribution
-![GitHub Contributions](https://ghchart.rshah.org/409ba5/Narges-Amini)
+![GitHub Contribution Graph](https://github-readme-activity-graph.vercel.app/graph?username=Narges-Amini&theme=github-compact&hide_border=true&area=true)
 
 #  My Journey
 Exploring, learning, and building projects in Web Development,
