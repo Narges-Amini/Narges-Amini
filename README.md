@@ -1,13 +1,13 @@
-## Hi, I'm Narges!
+# Hi, I'm Narges!
  
-# Junior Web Developer | Cloud & AI Enthusiast
+## Junior Web Developer | Cloud & AI Enthusiast
 
 I'm passionate about technology, building digital solutions,
 and continuously expanding my knowledge.
 I'm currently exploring Web Development, Cloud Computing,
 and Artificial Intelligence.
 
-# About Me
+## About Me
 -  Learning and building web applications.
 -  Exploring cloud computing and infrastructure.
 -  Discovering artificial intelligence and AI applications.
@@ -21,7 +21,7 @@ and Artificial Intelligence.
 - VS Code
 - Postman
 
-#  My Portfolio
+##  My Portfolio
 [Explore My Portfolio](portfolio/index.html)
 
 #  My Projects
