@@ -27,9 +27,12 @@ and Artificial Intelligence.
 #  My Projects
 [Explore My Projects](projects/project-links.md)
 
-##  GitHub Statistics
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Narges-Amini&show_icons=true&theme=tokyonight)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Narges-Amini&layout=compact&theme=tokyonight)
+##  GitHub Contribution
+<div align="center">
+
+
+
+</div>
 
 #  My Journey
 Exploring, learning, and building projects in Web Development,
