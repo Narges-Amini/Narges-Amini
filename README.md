@@ -32,4 +32,3 @@ and Artificial Intelligence.
 - LinkedIn: https://www.linkedin.com/in/narges-amini-a47108199/
 
 
-⭐ Thanks for visiting my repository!
